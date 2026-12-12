@@ -1,0 +1,125 @@
+.title2 {
+    text-align: center;
+    color: green;
+}
+
+.box1 {
+    background-color: #0d80e5;
+    color: white;
+    width: 50%;
+    height: 60px;
+    margin: 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.box2 {
+    background-color: #0d80e5;
+    color: white;
+    height: 60px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.box-button {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.box-button button {
+    width: 100px;
+    margin: 0 10px;
+}
+
+.boxrotate {
+    animation-name: example;
+    animation-duration: 1s;
+    animation-direction: alternate;
+    animation-iteration-count: 2;
+}
+
+@keyframes example {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(180deg);
+    }
+}
+
+.my-class-enter {
+    opacity: 0;
+}
+
+.my-class-enter-active {
+    opacity: 1;
+    transition: opacity 1000ms ease-in;
+}
+
+.my-class-enter-done {
+    opacity: 1;
+}
+
+.my-class-exit {
+    opacity: 1;
+}
+
+.my-class-exit-active {
+    opacity: 0;
+    transition: opacity 1000ms ease-out;
+}
+
+.my-class-exit-done {
+    opacity: 0;
+}
+
+
+/* Slide */
+
+.my-slide-enter {
+    transform: translateX(-100%);
+}
+
+.my-slide-enter-active {
+    animation: slide-in 100ms ease-in forwards;
+}
+
+.my-slide-exit {
+    transform: translateX(0%);
+}
+
+.my-slide-exit-active {
+    animation: slide-out 100ms ease-out forwards;
+}
+
+@keyframes slide-in {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0%);
+    }
+}
+
+@keyframes slide-out {
+    from {
+        transform: translateX(0%);
+    }
+    to {
+        transform: translateX(100%);
+    }
+}
