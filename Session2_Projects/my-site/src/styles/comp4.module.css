@@ -1,0 +1,11 @@
+.box {
+    background-color: aqua;
+    border: 2px solid #000;
+    padding: 100px;
+}
+
+.box2 {
+    background-color: rgb(41, 247, 0);
+    border: 2px solid #c71f1f;
+    padding: 10px;
+}
